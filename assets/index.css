@@ -934,6 +934,100 @@ section {
 .toggle-menu.show {
   display: block;
 }
+
+/* ============================================================
+   SECTION : Moyens de paiement acceptés
+   Fichier : assets/css/components.css
+   Structure HTML associée : .payment-methods
+   ============================================================ */
+
+/* --- Conteneur de la section ---------------------------------
+   Fond beige clair, contenu centré, espacement vertical ample */
+.payment-methods {
+  background-color: #f8f6f2;        /* Fond beige clair de la maquette */
+  padding: 64px 24px 56px;          /* Espace haut / côtés / bas */
+  text-align: center;               /* Centre le titre */
+  font-family: "Inter", sans-serif; /* Police de la maquette */
+}
+
+/* --- Titre ---------------------------------------------------
+   Texte gris, taille normale, non gras */
+.payment-methods__title {
+  margin: 0 0 56px;                 /* Espace entre le titre et la liste */
+  font-size: 18px;
+  font-weight: 400;
+  color: #6b6560;                   /* Gris chaud */
+}
+
+/* --- Liste des pastilles -------------------------------------
+   Flexbox centrée, avec retour à la ligne automatique
+   (utile quand il y a 8 moyens de paiement ou sur mobile) */
+.payment-methods__list {
+  display: flex;
+  flex-wrap: wrap;                  /* Passe à la ligne si manque de place */
+  justify-content: center;          /* Centre horizontalement */
+  gap: 20px 50px;                   /* 20px vertical / 50px horizontal */
+  margin: 0;
+  padding: 0;
+  list-style: none;                 /* Supprime les puces de la liste */
+}
+
+/* --- Pastille d'un moyen de paiement -------------------------
+   Carte blanche, bordure fine grise, coins arrondis, texte gras */
+.payment-methods__item {
+  display: flex;
+  align-items: center;              /* Centre le texte verticalement */
+  justify-content: center;
+  height: 54px;                     /* Hauteur fixe de la pastille */
+  padding: 0 26px;                  /* Marges internes horizontales */
+  background-color: #ffffff;        /* Fond blanc */
+  border: 1px solid #e3e0da;        /* Bordure fine grise */
+  border-radius: 14px;              /* Coins arrondis */
+  font-size: 17px;
+  font-weight: 600;                 /* Texte semi-gras */
+  color: #6b6661;                   /* Gris du texte */
+  white-space: nowrap;              /* Empêche le texte de se couper */
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; /* Animation douce */
+}
+
+/* --- État survol (hover) -------------------------------------
+   Léger changement de bordure et ombre discrète */
+.payment-methods__item:hover {
+  border-color: #c9c5bd;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Responsive : tablettes et mobiles ----------------------
+   Réduit les espaces et la taille du texte sur petits écrans */
+@media (max-width: 768px) {
+  .payment-methods {
+    padding: 48px 16px 40px;
+  }
+
+  .payment-methods__title {
+    margin-bottom: 32px;
+    font-size: 16px;
+  }
+
+  .payment-methods__list {
+    gap: 14px 16px;                 /* Espaces réduits entre les pastilles */
+  }
+
+  .payment-methods__item {
+    height: 48px;
+    padding: 0 18px;
+    font-size: 15px;
+  }
+}
+
+
+
+
+
+
+
+
+
 /* =========================================================
    FOOTER IMMOLSHI
    Style inspiré de la maquette fournie
